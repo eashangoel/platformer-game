@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Platformer Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="info">
+            <h1>2D Platformer Game</h1>
+            <div class="controls">
+                <h2>Controls:</h2>
+                <p><strong>Move Left:</strong> Arrow Left / A</p>
+                <p><strong>Move Right:</strong> Arrow Right / D</p>
+                <p><strong>Jump:</strong> Space / Arrow Up / W</p>
+            </div>
+            <div class="game-info">
+                <p>Reach the green flag at the end to win!</p>
+                <p>Avoid enemies or jump on them to defeat them.</p>
+            </div>
+        </div>
+        <canvas id="gameCanvas" tabindex="0"></canvas>
+        <div id="gameOverlay" class="overlay hidden">
+            <div class="overlay-content">
+                <h2 id="overlayTitle"></h2>
+                <p id="overlayMessage"></p>
+                <button id="restartButton" class="restart-btn">Restart Game</button>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
